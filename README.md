@@ -34,41 +34,22 @@ file:///C:/Users/Jimuel%20John/OneDrive/Documents/HUMCOM_FINAL_PROJ/Project_Desi
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\hSVyMtBC13vKIklDLcuh36zL3V6.webp"
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\InakapatidAnak.webp"
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\jQ2JgO_4f.jpg"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\KungMawawalaKaEp27.jpg"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\magkaribalposter-1.jpg"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\mTt9qyaVtejP2E9veN2ei1EyvWa.webp"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\MV5BNGNkZDI2MDEtNjgyMi00MjgyLThkMDEtYzkzNWEyNDc5NzNhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\MV5BNmM5ZTZjYmItMTRlNS00NzI5LTgyNDctOGQ3Yzk5ZTU2NGFiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\MV5BNWZmZmVjN2EtZWM4OC00M2Y1LTljOGQtMDZmMmY3YTE2ZDY5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\MV5BOWQwZWU3OTktMmYyYi00MjZmLWFlMGMtOWUzMWU0NzRlMzczXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\MV5BZjBjY2VjMjUtMzE3Yi00MTFiLThhMzYtNDYxNTUwM2QwNDNhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\SaDulongwalangHangganep70.jpg"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\TheStepdaughters.webp"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\tRVJaRRG3wvI5YIhuPTf6mOqJqk.webp"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\w2VKgf.jpg"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\c7dm1lpB4tkY25MuckNOnSrL6OD.webp"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\DobleKara.webp"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\Dolce Amore(2016).webp"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\MinsanLangKitaIIbigin.webp"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\MV5BNDhmNDA1ZTEtYzJjMS00YzhkLTgwYzAtM2FlODYwM2UwMjdhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-|
 "C:\Users\Jimuel John\Downloads\drive-download-20261210T103727Z-1-001\MV5BNzQ0OWFiZTEtZTM3Yi00NDg1LWJiZWQtMTkxNWUxODdkZDJhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-|
 └── README.md
